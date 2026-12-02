@@ -1,0 +1,117 @@
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/instrument-sans";
+
+/* Verde de la hoja de vida original como color de marca; las capturas reales llevan el peso visual. */
+:root {
+  --fondo: #f7faf8;
+  --banda: #e6efe9;
+  --texto: #14211a;
+  --suave: #52635a;
+  --linea: #cbd8d0;
+  --verde: #1f6b38;
+  --sobre-verde: #ffffff;
+  --titulos: "Bricolage Grotesque Variable", "Segoe UI", sans-serif;
+  --cuerpo: "Instrument Sans Variable", "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #101814;
+    --banda: #18231d;
+    --texto: #e7efea;
+    --suave: #9fb1a7;
+    --linea: #304037;
+    --verde: #7ccb93;
+    --sobre-verde: #0c2414;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--fondo); color: var(--texto); font: 1.0625rem/1.6 var(--cuerpo); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--verde); text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--verde); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--titulos); line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 5.5vw, 4rem); font-weight: 700; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -0.015em; }
+h3 { font-size: 1.4rem; }
+ul { padding-left: 1.1rem; display: grid; gap: 0.4rem; }
+li::marker { color: var(--verde); }
+
+.ancho { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+.seccion { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.banda { background: var(--banda); }
+.pila { display: grid; gap: 1.5rem; align-content: start; min-width: 0; }
+.pila-corta { display: grid; gap: 0.75rem; align-content: start; }
+.suave { color: var(--suave); }
+.nota { font-size: 0.95rem; }
+.tec { font-weight: 600; }
+.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 3rem clamp(2rem, 6vw, 5rem); }
+.banda h2 + .dos { margin-top: 2rem; }
+
+.barra { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 2rem; padding-block: 1.25rem; }
+.barra nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.barra nav a { color: var(--texto); text-decoration: none; padding-block: 0.35rem; }
+.barra nav a:hover { color: var(--verde); text-decoration: underline; }
+.marca { font-family: var(--titulos); font-weight: 700; color: var(--texto); text-decoration: none; }
+
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
+.boton { background: var(--verde); color: var(--sobre-verde); padding: 0.7rem 1.2rem; border-radius: 4px; font-weight: 600; text-decoration: none; }
+.boton:hover { filter: brightness(1.12); }
+.enlace { font-weight: 600; }
+
+.portada { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: end; padding-block: clamp(2rem, 6vw, 4.5rem) 1rem; }
+.intro { font-size: 1.2rem; max-width: 36rem; }
+.foto { width: clamp(9rem, 18vw, 13rem); border-radius: 4px; }
+
+.proyecto { display: grid; gap: 2rem; margin-top: 2.5rem; }
+.proyecto + .proyecto { margin-top: 5rem; }
+.proyecto-texto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 3rem; }
+.proyecto-texto h3 { font-size: 1.9rem; }
+.capturas { display: grid; gap: clamp(0.75rem, 2vw, 1.5rem); background: var(--banda); padding: clamp(0.75rem, 3vw, 2rem); border-radius: 6px; }
+.capturas img { border: 1px solid var(--linea); border-radius: 4px; }
+.capturas-escritorio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.capturas-movil { grid-template-columns: repeat(3, minmax(0, 16rem)); justify-content: center; }
+.medicitas { margin-top: 5rem; }
+
+/* Sistema clínico: sin capturas, la arquitectura y los módulos son la imagen */
+.clinica { display: grid; gap: 2rem; margin-top: 2.5rem; padding: clamp(1.25rem, 4vw, 3rem); border-radius: 6px; background: #17492a; color: #f1f8f3; }
+.clinica + .proyecto { margin-top: 5rem; }
+.clinica h3 { font-size: clamp(1.7rem, 4vw, 2.6rem); max-width: 22ch; }
+.clinica .suave, .clinica .nota { color: #bfdcc8; }
+.clinica-intro { font-size: 1.15rem; max-width: 42rem; }
+.clinica > p { max-width: 46rem; }
+.capas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
+.capas li { position: relative; display: grid; align-content: start; background: #f1f8f3; color: #14211a; padding: 1rem 1.2rem; border-radius: 4px; }
+.capas li + li::before { content: "→"; position: absolute; left: -1.9rem; top: 50%; translate: 0 -50%; color: #f1f8f3; font-size: 1.3rem; }
+.modulos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem; }
+.modulos dt { font: 700 1.1rem var(--titulos); }
+.modulos dd { color: #d5e8db; font-size: 0.97rem; }
+
+.tabla { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+caption { text-align: left; color: var(--suave); padding-bottom: 0.5rem; }
+th, td { text-align: left; padding: 0.65rem 1rem 0.65rem 0; border-top: 1px solid var(--linea); white-space: nowrap; }
+tbody th { font-weight: 400; white-space: normal; min-width: 9rem; }
+.mejora { color: var(--verde); font-weight: 700; }
+
+.subtitulo { margin: 5rem 0 1rem; }
+.otros { list-style: none; padding: 0; gap: 0; }
+.otros li { display: grid; grid-template-columns: 1fr 2fr 1.2fr; gap: 0.25rem 2rem; padding-block: 1rem; border-top: 1px solid var(--linea); }
+.otros a { font-weight: 600; }
+.lista { display: grid; gap: 1rem; }
+.lista dt { font-weight: 700; }
+.lista dd { color: var(--suave); }
+.correo { font: 700 clamp(1.15rem, 4.5vw, 2.4rem) var(--titulos); overflow-wrap: anywhere; justify-self: start; }
+
+@media (max-width: 44rem) {
+  .portada, .proyecto-texto, .otros li { grid-template-columns: minmax(0, 1fr); }
+  .foto { order: -1; width: 7rem; }
+  .capas { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
+  .capas li + li::before { content: "↓"; left: 50%; top: -1.1rem; translate: -50% -50%; }
+  .modulos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capturas-escritorio { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

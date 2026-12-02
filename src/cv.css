@@ -1,0 +1,26 @@
+.hoja { max-width: 52rem; margin: 1rem auto 4rem; padding-inline: clamp(1rem, 4vw, 2.5rem); display: grid; gap: 1.75rem; font-size: 1rem; line-height: 1.5; }
+.hoja h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); color: var(--verde); }
+.hoja h2 { font-size: 1.2rem; color: var(--verde); border-bottom: 2px solid var(--verde); padding-bottom: 0.3rem; }
+.hoja h3 { font-size: 1.05rem; }
+.hoja section { display: grid; gap: 0.6rem; min-width: 0; }
+.hoja ul { gap: 0.15rem; }
+.hoja a { overflow-wrap: anywhere; }
+.cv-item { display: grid; gap: 0.25rem; }
+.cv-item + .cv-item { margin-top: 0.5rem; }
+.cv-cabeza { display: flex; gap: 1.5rem; align-items: center; }
+.cv-cabeza img { width: 6.5rem; border-radius: 4px; }
+.cv-cabeza > div { min-width: 0; }
+
+@page { size: Letter; margin: 14mm 16mm; }
+@media print {
+  body { background: #fff; }
+  .no-imprimir { display: none; }
+  .hoja { margin: 0; padding: 0; max-width: none; font-size: 9.6pt; line-height: 1.36; gap: 10pt; }
+  .hoja h1 { font-size: 20pt; }
+  .hoja h2 { font-size: 12pt; break-after: avoid; }
+  .hoja h3 { font-size: 10.5pt; }
+  .hoja section { gap: 4pt; }
+  .cv-cabeza img { width: 70pt; }
+  .cv-item { break-inside: avoid; }
+  .hoja a { color: inherit; text-decoration: none; }
+}
