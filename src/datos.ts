@@ -25,7 +25,7 @@ export const persona = {
   whatsapp: "https://wa.me/573022233460",
   github: GITHUB,
   perfil:
-    "Desarrollador de software con experiencia en la construcción de sistemas empresariales de extremo a extremo: levantamiento de requisitos con las áreas de negocio, diseño de base de datos, backend, frontend y soporte después de la puesta en marcha. Trabajo principalmente con JavaScript, TypeScript, React y Node.js. Busco una posición donde pueda aportar autonomía técnica, capacidad de aprendizaje y compromiso con soluciones que generen valor real.",
+    "Desarrollador de software con dos años y medio de experiencia en empresa, incluidas las prácticas, en la construcción de sistemas empresariales de extremo a extremo: levantamiento de requisitos con las áreas de negocio, diseño de base de datos, backend, frontend y soporte después de la puesta en marcha. Trabajo principalmente con JavaScript, TypeScript, React y Node.js. Busco una posición donde pueda aportar autonomía técnica, capacidad de aprendizaje y compromiso con soluciones que generen valor real.",
 };
 
 export const proyectos: Proyecto[] = [
@@ -133,7 +133,7 @@ export const experiencia = [
   {
     cargo: "Auxiliar en Desarrollo de Software (prácticas)",
     empresa: "Logistic Negotium S.A.S. / Clasis Salus S.A.S.",
-    fechas: "",
+    fechas: "Enero 2023 – agosto 2023",
     logros: ["Soporte y corrección de errores en aplicaciones internas.", "Integración de nuevas tecnologías y mantenimiento de sistemas empresariales."],
   },
 ];
